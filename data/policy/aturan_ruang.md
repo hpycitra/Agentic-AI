@@ -1,7 +1,7 @@
 # Kebijakan Booking Ruang Rapat — Perpustakaan Universitas Harkat Negeri
 
 ## 1. Durasi dan Kapasitas
-- Durasi booking standar otomatis disetujui adalah maksimal **3 jam** per pemesanan.
+- Durasi booking standar otomatis disetujui adalah maksimal **2 jam** per pemesanan.
 - Jumlah peserta tidak boleh melebihi **kapasitas maksimum** ruang rapat yang dipilih.
 - Booking dengan durasi **lebih dari 2 jam** wajib masuk antrian **persetujuan Pustakawan (Human-in-the-Loop)**.
 
